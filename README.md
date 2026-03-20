@@ -2,7 +2,7 @@
 
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-This repository is a [*Tauri*][Tauri] implementation for downloading nightly builds for the [**GregTech Lite Modpack**][Modpack], used to download the latest version of the modpack. 
+This repository is a [*Tauri*][Tauri] implementation for downloading nightly build for the [**GregTech Lite Modpack**][Modpack], used to download the latest version of the modpack. 
 
 This downloader can export modpack in formats that are available for installation with any MC launcher.
 
